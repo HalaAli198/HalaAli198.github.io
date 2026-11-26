@@ -77,7 +77,7 @@
       <ul>
       <li>
       <strong>2026:</strong> Paper accepted at IEEE ACSAC 2026:
-     "I Don't Care How You Hide It, I Care What You Do: Runtime Detection of Malicious ML Models."
+      <a href="https://arxiv.org/abs/2611.08745">"I Don't Care How You Hide It, I Care What You Do: Runtime Detection of Malicious ML Models."</a>
       </li>
       
         <li>
@@ -145,7 +145,22 @@
     <!-- ==================== SELECTED PROJECTS ==================== -->
 <section>
   <h2>Selected Projects</h2>
-
+  <h3>ModelShield: Runtime Detection of Malicious ML Models</h3>
+  <p>
+  Built a runtime scanner that detects malicious ML models by monitoring their
+  behavior during loading and inference, combining framework-level instrumentation
+  with eBPF syscall tracing. Found real-world malicious models on Hugging Face that
+  static scanners missed, including a live reverse-shell payload, and disclosed them
+  to Hugging Face Security.
+  </p>
+  <p>
+  <strong>Code:</strong> <a href="https://github.com/HalaAli198/ModelShield">GitHub</a> |
+  <strong>Paper:</strong> <a href="https://arxiv.org/abs/2611.08745">IEEE ACSAC 2026</a>
+</p>
+<p>
+  <strong>Keywords:</strong> ML supply chain security, malicious models, eBPF,
+  runtime monitoring, pickle deserialization, Hugging Face.
+</p>
   <h3>MEM-SBOM: Runtime SBOM Generation from Python Memory</h3>
   <p>
     Built memory forensics techniques to generate execution-grounded SBOMs from
